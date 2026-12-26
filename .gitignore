@@ -22,3 +22,9 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+._*
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
